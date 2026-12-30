@@ -1,0 +1,108 @@
+{
+  "n_rows": 11142,
+  "n_fraud": 1142,
+  "fraud_rate": 0.10249506372285047,
+  "cv_table": [
+    {
+      "Model": "Gradient Boosting",
+      "precision": 0.9989,
+      "recall": 0.9847,
+      "f1": 0.9917,
+      "roc_auc": 0.9988,
+      "pr_auc": 0.9952
+    },
+    {
+      "Model": "Hist Gradient Boosting",
+      "precision": 0.9967,
+      "recall": 0.9858,
+      "f1": 0.9912,
+      "roc_auc": 0.9974,
+      "pr_auc": 0.9954
+    },
+    {
+      "Model": "Random Forest",
+      "precision": 0.9978,
+      "recall": 0.9847,
+      "f1": 0.9912,
+      "roc_auc": 0.9977,
+      "pr_auc": 0.9947
+    },
+    {
+      "Model": "Decision Tree",
+      "precision": 0.9913,
+      "recall": 0.9891,
+      "f1": 0.9902,
+      "roc_auc": 0.994,
+      "pr_auc": 0.9816
+    },
+    {
+      "Model": "Logistic Regression",
+      "precision": 0.8638,
+      "recall": 0.9869,
+      "f1": 0.921,
+      "roc_auc": 0.9982,
+      "pr_auc": 0.987
+    }
+  ],
+  "best_model": "Gradient Boosting",
+  "auc_with_step": 0.9999846567944098,
+  "auc_without_step": 0.9971001341434546,
+  "threshold": 0.05,
+  "test_metrics": {
+    "accuracy": 0.9977568416330193,
+    "precision": 0.9955555555555555,
+    "recall": 0.9824561403508771,
+    "f1": 0.9889624724061811,
+    "roc_auc": 0.9970968463136853,
+    "pr_auc": 0.9866952862108554
+  },
+  "confusion": {
+    "tn": 2000,
+    "fp": 1,
+    "fn": 4,
+    "tp": 224
+  },
+  "financial": {
+    "no_model": {
+      "revenue": 2054910.6696000001,
+      "fraud_loss": 235846526.37,
+      "fraud_prevented": 0.0,
+      "lost_fees_false_alarms": 0.0,
+      "review_costs": 0.0,
+      "profit": -233791615.7004
+    },
+    "with_model": {
+      "revenue": 2053586.3966,
+      "fraud_loss": 2249763.21,
+      "fraud_prevented": 233596763.16,
+      "lost_fees_false_alarms": 1324.273,
+      "review_costs": 22500.0,
+      "profit": -218676.81339999987
+    },
+    "perfect": {
+      "revenue": 2054910.6696000001,
+      "fraud_loss": 0.0,
+      "fraud_prevented": 235846526.37,
+      "lost_fees_false_alarms": 0.0,
+      "review_costs": 22800.0,
+      "profit": 2032110.6696000001
+    },
+    "assumptions": {
+      "fee_rate": 0.01,
+      "review_cost": 100.0
+    },
+    "model_error_loss": 2251087.483,
+    "profit_improvement": 233572938.887,
+    "test_total_fraud_amount": 235846526.37
+  },
+  "top_features": {
+    "origEmptied": 0.5338,
+    "amountToBalanceRatio": 0.0523,
+    "errorBalanceOrig": 0.0266,
+    "amount": 0.0106,
+    "type_CASH_OUT": 0.0072,
+    "oldbalanceOrg": 0.0058,
+    "errorBalanceDest": 0.0023,
+    "oldbalanceDest": 0.0014
+  }
+}
